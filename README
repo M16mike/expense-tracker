@@ -1,0 +1,174 @@
+#  Expense Tracker Dashboard
+
+A modern, responsive **Expense Tracker Dashboard** built with **HTML, CSS, and Vanilla JavaScript**. The application allows users to manage income and expenses, visualize spending patterns, and monitor category budgets through interactive charts and progress indicators.
+
+##  Overview
+
+This project demonstrates core front-end development concepts, including:
+
+- Dynamic DOM manipulation
+- JavaScript array methods (`map`, `filter`, `reduce`)
+- Form validation
+- Local Storage
+- Responsive UI Design
+- Interactive data visualization using Chart.js
+
+The goal is to build a real-world financial dashboard without relying on front-end frameworks.
+
+---
+
+##  Features
+
+### Current Features
+
+- Responsive dashboard layout
+- Summary cards
+  - Total Balance
+  - Total Income
+  - Total Expenses
+- Transaction form
+- Transaction list
+- Category breakdown section
+- Monthly budget section
+
+### Planned Features
+
+- Add income and expense transactions
+- Delete transactions
+- Real-time balance calculations
+- Category filtering
+- Transaction search
+- Doughnut chart with Chart.js
+- Monthly category budgets
+- Budget progress bars
+- Budget warning colors
+- Local Storage persistence
+- Dark mode
+- Export transactions to CSV
+
+---
+
+##  Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- Chart.js
+
+---
+
+##  Project Structure
+
+```text
+expense-tracker/
+│
+├── index.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── app.js
+│
+├── assets/
+│
+└── README.md
+```
+
+---
+
+##  Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/expense-tracker.git
+```
+
+### Open the project
+
+```bash
+cd expense-tracker
+```
+
+Open `index.html` in your browser or use the **Live Server** extension in VS Code.
+
+---
+
+## 📸 Screenshots
+
+Coming soon.
+
+---
+
+##  Learning Objectives
+
+This project is designed to practice:
+
+- CRUD operations
+- DOM manipulation
+- Event handling
+- Data structures
+- JavaScript array methods
+- State management
+- Responsive web design
+- Data visualization
+
+---
+
+##  Project Roadmap
+
+- [x] Project setup
+- [x] Dashboard UI
+- [ ] Add transactions
+- [ ] Delete transactions
+- [ ] Live balance updates
+- [ ] Local Storage
+- [ ] Category filtering
+- [ ] Search transactions
+- [ ] Chart.js integration
+- [ ] Budget tracking
+- [ ] Responsive improvements
+- [ ] UI animations
+- [ ] Dark mode
+
+---
+
+##  Contributing
+
+Contributions, suggestions, and improvements are welcome.
+
+1. Fork the repository
+2. Create a feature branch
+
+```bash
+git checkout -b feature/new-feature
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Add new feature"
+```
+
+4. Push the branch
+
+```bash
+git push origin feature/new-feature
+```
+
+5. Open a Pull Request
+
+---
+
+##  License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+Michael Kofi Assiama
+
+GitHub: https://github.com/M16mike

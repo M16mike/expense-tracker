@@ -13,47 +13,132 @@
     <h1>Expense Tracker</h1>
 </header>
 
-<main>
 
+<main class="container">
+
+    <!-- Summary Cards -->
     <section class="summary">
-        <section class="summary">
 
-    <div class="card balance">
-        <h3>Total Balance</h3>
-        <p id="balance">$0.00</p>
-    </div>
+        <div class="card balance">
+            <h3>Total Balance</h3>
+            <p id="balance">$0.00</p>
+        </div>
 
-    <div class="card income">
-        <h3>Total Income</h3>
-        <p id="income">$0.00</p>
-    </div>
+        <div class="card income">
+            <h3>Total Income</h3>
+            <p id="income">$0.00</p>
+        </div>
 
-    <div class="card expense">
-        <h3>Total Expenses</h3>
-        <p id="expense">$0.00</p>
-    </div>
-
-</section>
+        <div class="card expense">
+            <h3>Total Expenses</h3>
+            <p id="expense">$0.00</p>
+        </div>
 
     </section>
 
-    <section class="transaction-form">
+    <!-- Main Content -->
+    <section class="dashboard">
+
+        <!-- Transaction Form -->
+        <div class="panel">
+
+            <h2>Add Transaction</h2>
+
+            <form id="transactionForm">
+
+                <input
+                    type="text"
+                    id="description"
+                    placeholder="Description"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Amount"
+                    required
+                >
+
+                <select id="category">
+
+                    <option value="">Choose Category</option>
+
+                    <option>Food</option>
+                    <option>Rent</option>
+                    <option>Transport</option>
+                    <option>Entertainment</option>
+                    <option>Shopping</option>
+                    <option>Salary</option>
+                    <option>Utilities</option>
+
+                </select>
+
+                <select id="type">
+
+                    <option value="">Transaction Type</option>
+
+                    <option value="income">Income</option>
+                    <option value="expense">Expense</option>
+
+                </select>
+
+                <input
+                    type="date"
+                    id="date"
+                >
+
+                <button type="submit">
+                    Add Transaction
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- Transactions -->
+        <div class="panel">
+
+            <h2>Transactions</h2>
+
+            <div id="transactionList">
+
+                <p>No transactions yet.</p>
+
+            </div>
+
+        </div>
 
     </section>
 
-    <section class="transactions">
+    <!-- Bottom Section -->
 
-    </section>
+    <section class="dashboard">
 
-    <section class="chart">
+        <div class="panel">
 
-    </section>
+            <h2>Category Breakdown</h2>
 
-    <section class="budgets">
+            <canvas id="expenseChart"></canvas>
+
+        </div>
+
+        <div class="panel">
+
+            <h2>Monthly Budgets</h2>
+
+            <div id="budgetList">
+
+                <p>No budgets set.</p>
+
+            </div>
+
+        </div>
 
     </section>
 
 </main>
+
 
 <script src="js/app.js"></script>
 
